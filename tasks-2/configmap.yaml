@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: hello-world-config
+  namespace: production
+data:
+  index.html: |
+    <html>
+    <body>
+    <h1>Hello World</h1>
+    </body>
+    </html>
